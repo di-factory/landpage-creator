@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<!--
+  PROTOTYPE, throwaway. Three structurally different landing pages for client-01
+  (psychologist, online, anxiety and couples therapy, bookings by WhatsApp), switchable
+  with ?variant=A|B|C, the arrows in the bottom bar, or the arrow keys.
+  Dashed boxes marked "Por aprobar" are placeholders the client has not supplied.
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Psicología en línea · Ansiedad y pareja</title>
+<style>
+  :root { --wa: #1f9d55; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; }
+  a { color: inherit; }
+  img, .photo { display: block; max-width: 100%; }
+  .variant { display: none; }
+  .variant.on { display: block; }
+
+  /* Placeholders the client must approve */
+  .ph { outline: 2px dashed #d97706; outline-offset: 3px; position: relative; }
+  .ph::after { content: "Por aprobar"; position: absolute; top: -.7em; right: .5em; font: 600 11px/1.6 system-ui;
+    background: #d97706; color: #fff; padding: 0 .5em; border-radius: 4px; letter-spacing: .02em; }
+  .photo { border-radius: 16px; aspect-ratio: 4/5; display: grid; place-items: center; text-align: center;
+    color: rgba(255,255,255,.9); font-size: 14px; padding: 1em; }
+
+  .btn-wa { display: inline-flex; align-items: center; gap: .5em; background: var(--wa); color: #fff; text-decoration: none;
+    font-weight: 600; padding: .9em 1.4em; border-radius: 999px; box-shadow: 0 6px 18px rgba(31,157,85,.3); }
+  .btn-wa:hover { filter: brightness(1.08); }
+  .btn-wa svg { width: 1.2em; height: 1.2em; fill: currentColor; }
+
+  /* ===== Variant A: classic hero, calm sage ===== */
+  #A { background: #f6f8f5; color: #23312b; }
+  #A .wrap { max-width: 1080px; margin: auto; padding: 0 24px; }
+  #A header { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; }
+  #A .brand { font-weight: 700; }
+  #A .hero { display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: center; padding: 48px 0 72px; }
+  #A h1 { font-size: clamp(2rem, 4vw, 3.1rem); line-height: 1.15; margin: 0 0 16px; }
+  #A .lead { font-size: 1.15rem; color: #4b5d55; margin: 0 0 28px; }
+  #A .photo { background: linear-gradient(160deg, #8fb3a0, #4f7a66); }
+  #A section { padding: 64px 0; }
+  #A h2 { font-size: 1.8rem; margin: 0 0 24px; }
+  #A .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  #A .card { background: #fff; border-radius: 16px; padding: 28px; box-shadow: 0 2px 12px rgba(0,0,0,.05); }
+  #A .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; counter-reset: s; }
+  #A .step::before { counter-increment: s; content: counter(s); display: grid; place-items: center; width: 40px; height: 40px;
+    border-radius: 50%; background: #dbe7df; font-weight: 700; margin-bottom: 12px; }
+  #A .alt { background: #fff; }
+  #A details { background: #f6f8f5; border-radius: 12px; padding: 16px 20px; margin-bottom: 12px; }
+  #A summary { font-weight: 600; cursor: pointer; }
+  #A .final { text-align: center; background: #23312b; color: #eef3ef; border-radius: 24px; padding: 56px 24px; margin: 64px 0; }
+  #A footer { padding: 32px 0 96px; font-size: .9rem; color: #6b7c74; display: flex; gap: 24px; flex-wrap: wrap; }
+
+  /* ===== Variant B: editorial, one question at a time ===== */
+  #B { background: #fbf7f1; color: #2b2622; font-family: Georgia, "Times New Roman", serif; }
+  #B .col { max-width: 680px; margin: auto; padding: 0 24px; }
+  #B .top { text-align: center; padding: 40px 0 8px; font-family: system-ui, sans-serif; font-size: .9rem; letter-spacing: .12em;
+    text-transform: uppercase; color: #8a7a6a; }
+  #B h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1.12; text-align: center; margin: 40px 0 16px; font-weight: 400; }
+  #B .sub { text-align: center; font-size: 1.2rem; color: #6b5f55; margin-bottom: 40px; }
+  #B .tabs { display: flex; justify-content: center; gap: 12px; font-family: system-ui, sans-serif; margin-bottom: 40px; flex-wrap: wrap; }
+  #B .tabs button { border: 1.5px solid #2b2622; background: transparent; padding: .7em 1.3em; border-radius: 999px; font: 600 1rem system-ui;
+    cursor: pointer; color: #2b2622; }
+  #B .tabs button[aria-pressed="true"] { background: #2b2622; color: #fbf7f1; }
+  #B .panel { display: none; font-size: 1.15rem; }
+  #B .panel.on { display: block; }
+  #B .panel p:first-child::first-letter { font-size: 3.2em; float: left; line-height: .9; padding: .05em .1em 0 0; }
+  #B .cta { text-align: center; margin: 40px 0 72px; font-family: system-ui, sans-serif; }
+  #B .photo { background: linear-gradient(160deg, #d9b99b, #a07855); aspect-ratio: 16/9; margin: 0 0 56px; }
+  #B hr { border: 0; border-top: 1px solid #e4d9cc; margin: 56px 0; }
+  #B h2 { font-weight: 400; font-size: 1.7rem; }
+  #B ol { padding-left: 1.2em; font-size: 1.1rem; }
+  #B li { margin-bottom: .8em; }
+  #B footer { font-family: system-ui, sans-serif; font-size: .85rem; color: #8a7a6a; text-align: center; padding: 40px 0 110px; }
+
+  /* ===== Variant C: booking first, fixed side panel ===== */
+  #C { background: #eef0f8; color: #1e2140; }
+  #C .layout { display: grid; grid-template-columns: 380px 1fr; min-height: 100vh; }
+  #C aside { position: sticky; top: 0; height: 100vh; background: #262a52; color: #e8eaf6; padding: 40px 32px;
+    display: flex; flex-direction: column; gap: 20px; }
+  #C aside .photo { background: linear-gradient(160deg, #7c83c9, #3b4185); aspect-ratio: 1; width: 160px; border-radius: 50%; }
+  #C aside h1 { font-size: 1.6rem; margin: 0; line-height: 1.2; }
+  #C .tags { display: flex; gap: 8px; flex-wrap: wrap; }
+  #C .tags span { background: rgba(255,255,255,.12); padding: .3em .8em; border-radius: 999px; font-size: .85rem; }
+  #C aside .btn-wa { justify-content: center; margin-top: auto; }
+  #C main { padding: 48px clamp(24px, 5vw, 72px) 110px; max-width: 820px; }
+  #C h2 { font-size: 1.5rem; margin: 48px 0 16px; }
+  #C h2:first-child { margin-top: 0; }
+  #C .booker { background: #fff; border-radius: 20px; padding: 28px; box-shadow: 0 8px 30px rgba(30,33,64,.08); }
+  #C .booker h2 { margin-top: 0; }
+  #C fieldset { border: 0; padding: 0; margin: 0 0 20px; }
+  #C legend { font-weight: 600; margin-bottom: 10px; }
+  #C .chips { display: flex; gap: 10px; flex-wrap: wrap; }
+  #C .chips label { border: 1.5px solid #c7cbe6; border-radius: 12px; padding: .6em 1em; cursor: pointer; }
+  #C .chips input { position: absolute; opacity: 0; }
+  #C .chips input:checked + span { font-weight: 700; }
+  #C .chips label:has(input:checked) { border-color: #3b4185; background: #e6e8f7; }
+  #C .preview { background: #e9f7ef; border-radius: 12px; padding: 12px 16px; font-size: .95rem; margin-bottom: 16px; }
+  #C .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  #C .box { background: #fff; border-radius: 16px; padding: 20px; }
+  #C footer { font-size: .85rem; color: #5b5f85; margin-top: 56px; }
+
+  @media (max-width: 800px) {
+    #A .hero, #A .cards, #A .steps, #C .grid2 { grid-template-columns: 1fr; }
+    #C .layout { grid-template-columns: 1fr; }
+    #C aside { position: static; height: auto; }
+  }
+
+  /* ===== Prototype switcher (not part of any design) ===== */
+  #switcher { position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%); z-index: 99; display: flex; align-items: center; gap: 4px;
+    background: #111; color: #fff; border-radius: 999px; padding: 6px; box-shadow: 0 8px 28px rgba(0,0,0,.35); font: 600 14px system-ui; }
+  #switcher button { background: #333; color: #fff; border: 0; width: 34px; height: 34px; border-radius: 50%; cursor: pointer; font-size: 16px; }
+  #switcher span { padding: 0 14px; white-space: nowrap; }
+</style>
+</head>
+<body>
+
+<!-- ======================= VARIANT A ======================= -->
+<div class="variant" id="A" data-name="Hero clásico">
+  <div class="wrap">
+    <header>
+      <span class="brand ph">[Tu nombre], Psicólogo</span>
+      <a class="btn-wa js-wa" href="#">Agendar cita</a>
+    </header>
+    <div class="hero">
+      <div>
+        <h1>Terapia en línea para la ansiedad y la vida en pareja</h1>
+        <p class="lead">Sesiones por videollamada desde donde estés. Un espacio confidencial para entender lo que te pasa y empezar a sentirte mejor.</p>
+        <a class="btn-wa js-wa" href="#"><svg viewBox="0 0 24 24"><use href="#wa-icon"/></svg>Agenda por WhatsApp</a>
+      </div>
+      <div class="photo ph">Foto de ejemplo<br>(tu retrato con buena luz)</div>
+    </div>
+  </div>
+
+  <section class="alt"><div class="wrap">
+    <h2>¿En qué te puedo ayudar?</h2>
+    <div class="cards">
+      <div class="card"><h3>Ansiedad</h3><p>Preocupación constante, insomnio, sensación de no poder parar la mente. Trabajamos herramientas concretas para recuperar la calma.</p></div>
+      <div class="card"><h3>Terapia de pareja</h3><p>Discusiones que se repiten, distancia, problemas de comunicación. Un espacio neutral para que ambos se escuchen.</p></div>
+    </div>
+  </div></section>
+
+  <section><div class="wrap">
+    <h2>Cómo empezar</h2>
+    <div class="steps">
+      <div class="step"><h3>Escríbeme</h3><p>Mándame un WhatsApp y cuéntame brevemente qué te gustaría trabajar.</p></div>
+      <div class="step"><h3>Elegimos horario</h3><p>Te propongo un día y una hora que te acomoden.</p></div>
+      <div class="step"><h3>Primera sesión</h3><p>Nos vemos por videollamada. Solo necesitas un lugar tranquilo y privado.</p></div>
+    </div>
+  </div></section>
+
+  <section class="alt"><div class="wrap">
+    <h2>Mi formación</h2>
+    <p class="ph">Lic. en Psicología por [universidad] · Cédula profesional [número] · [Especialidad o maestría] · [N] años de experiencia.</p>
+  </div></section>
+
+  <section><div class="wrap">
+    <h2>Preguntas frecuentes</h2>
+    <details class="ph"><summary>¿Cómo es la primera sesión?</summary><p>Hablamos de lo que te trae a terapia y de lo que esperas lograr. No tienes que llegar con nada preparado.</p></details>
+    <details><summary>¿Lo que cuento es confidencial?</summary><p>Sí. Todo lo que se habla en sesión es confidencial, por ética profesional.</p></details>
+    <details><summary>¿Funciona la terapia en línea?</summary><p>Sí. La terapia por videollamada es tan efectiva como la presencial para la ansiedad y la terapia de pareja, y te ahorra traslados.</p></details>
+    <div class="final">
+      <h2>Da el primer paso hoy</h2>
+      <p>Escríbeme y encontramos un horario para ti.</p>
+      <a class="btn-wa js-wa" href="#"><svg viewBox="0 0 24 24"><use href="#wa-icon"/></svg>Agenda por WhatsApp</a>
+    </div>
+  </div></section>
+
+  <div class="wrap"><footer>
+    <span>Atención en línea · <span class="ph">[Horario]</span></span>
+    <span>WhatsApp <span class="js-phone"></span></span>
+    <a href="#" class="ph">Aviso de privacidad (borrador)</a>
+  </footer></div>
+</div>
+
+<!-- ======================= VARIANT B ======================= -->
+<div class="variant" id="B" data-name="Editorial, por motivo">
+  <div class="col">
+    <div class="top"><span class="ph">[Tu nombre]</span> · Psicología en línea</div>
+    <h1>¿Qué te gustaría que fuera distinto?</h1>
+    <p class="sub">Elige lo que más se parece a lo que estás viviendo.</p>
+    <div class="tabs" role="group">
+      <button data-panel="b-ans" aria-pressed="true">Vivo con ansiedad</button>
+      <button data-panel="b-par" aria-pressed="false">Mi relación de pareja</button>
+    </div>
+    <div class="panel on" id="b-ans">
+      <p>La ansiedad no es debilidad ni algo que tengas que aguantar. Es una señal de que algo necesita atención. En terapia aprendemos a entender qué la dispara y a usar herramientas que funcionan en tu día a día.</p>
+      <p>Las sesiones son por videollamada, así que puedes empezar sin moverte de casa.</p>
+    </div>
+    <div class="panel" id="b-par">
+      <p>Cuando las mismas discusiones se repiten, es fácil sentir que ya no hay salida. La terapia de pareja ofrece un espacio neutral donde los dos pueden hablar y, sobre todo, escucharse.</p>
+      <p>Pueden conectarse juntos o cada uno desde su lugar, por videollamada.</p>
+    </div>
+    <div class="cta"><a class="btn-wa js-wa" href="#"><svg viewBox="0 0 24 24"><use href="#wa-icon"/></svg>Escríbeme por WhatsApp</a></div>
+    <div class="photo ph">Foto de ejemplo (espacio tranquilo, luz natural)</div>
+    <h2>Así empezamos</h2>
+    <ol>
+      <li>Me escribes por WhatsApp contándome brevemente qué te pasa.</li>
+      <li>Acordamos un horario que te acomode.</li>
+      <li>Nos vemos en línea, en un espacio confidencial.</li>
+    </ol>
+    <hr>
+    <h2>Sobre mí</h2>
+    <p class="ph">Soy psicólogo en Monterrey. [Formación, cédula profesional y años de experiencia.]</p>
+    <footer>
+      Atención en línea · <span class="ph">[Horario]</span> · WhatsApp <span class="js-phone"></span> · <a href="#" class="ph">Aviso de privacidad (borrador)</a>
+    </footer>
+  </div>
+</div>
+
+<!-- ======================= VARIANT C ======================= -->
+<div class="variant" id="C" data-name="Agenda primero">
+  <div class="layout">
+    <aside>
+      <div class="photo ph">Foto de ejemplo</div>
+      <h1 class="ph">[Tu nombre]</h1>
+      <div>Psicólogo · Monterrey · Sesiones en línea</div>
+      <div class="tags"><span>Ansiedad</span><span>Pareja</span><span>Videollamada</span></div>
+      <div class="ph" style="font-size:.9rem">Cédula profesional [número]</div>
+      <a class="btn-wa js-wa" href="#"><svg viewBox="0 0 24 24"><use href="#wa-icon"/></svg>Agenda por WhatsApp</a>
+    </aside>
+    <main>
+      <div class="booker">
+        <h2>Agenda tu primera sesión</h2>
+        <fieldset><legend>¿Qué te gustaría trabajar?</legend>
+          <div class="chips" data-group="motivo">
+            <label><input type="radio" name="motivo" value="ansiedad" checked><span>Ansiedad</span></label>
+            <label><input type="radio" name="motivo" value="terapia de pareja"><span>Terapia de pareja</span></label>
+            <label><input type="radio" name="motivo" value="algo más"><span>Otra cosa</span></label>
+          </div>
+        </fieldset>
+        <fieldset><legend>¿Cuándo te acomoda?</legend>
+          <div class="chips">
+            <label><input type="radio" name="cuando" value="por la mañana" checked><span>Mañana</span></label>
+            <label><input type="radio" name="cuando" value="por la tarde"><span>Tarde</span></label>
+            <label><input type="radio" name="cuando" value="por la noche"><span>Noche</span></label>
+          </div>
+        </fieldset>
+        <div class="preview" id="c-preview"></div>
+        <a class="btn-wa" id="c-send" href="#"><svg viewBox="0 0 24 24"><use href="#wa-icon"/></svg>Enviar por WhatsApp</a>
+      </div>
+
+      <h2>Cómo trabajo</h2>
+      <div class="grid2">
+        <div class="box"><h3>Ansiedad</h3><p>Entendemos qué la dispara y practicamos herramientas para tu día a día.</p></div>
+        <div class="box"><h3>Pareja</h3><p>Un espacio neutral para comunicarse mejor y salir de las discusiones que se repiten.</p></div>
+        <div class="box"><h3>100% en línea</h3><p>Por videollamada, desde un lugar tranquilo y privado.</p></div>
+        <div class="box"><h3>Confidencial</h3><p>Lo que se habla en sesión se queda en sesión.</p></div>
+      </div>
+      <footer>Atención en línea · <span class="ph">[Horario]</span> · WhatsApp <span class="js-phone"></span> · <a href="#" class="ph">Aviso de privacidad (borrador)</a></footer>
+    </main>
+  </div>
+</div>
+
+<svg width="0" height="0" style="position:absolute"><symbol id="wa-icon" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3Z"/></symbol></svg>
+
+<div id="switcher" aria-label="Prototype switcher">
+  <button id="prev" title="Anterior (←)">‹</button>
+  <span id="label"></span>
+  <button id="next" title="Siguiente (→)">›</button>
+</div>
+
+<script>
+  // Client data (from clients/client-01/answers.md)
+  const PHONE = "5591981815";            // Mexican number, 10 digits
+  const WA = "https://wa.me/52" + PHONE;
+  const DEFAULT_MSG = "Hola, vi tu página y me gustaría agendar una cita.";
+
+  document.querySelectorAll(".js-wa").forEach(a => {
+    a.href = WA + "?text=" + encodeURIComponent(DEFAULT_MSG); a.target = "_blank"; a.rel = "noopener";
+  });
+  document.querySelectorAll(".js-phone").forEach(s => s.textContent = PHONE.replace(/(\d{2})(\d{4})(\d{4})/, "$1 $2 $3"));
+
+  // Variant B tabs
+  document.querySelectorAll("#B .tabs button").forEach(b => b.addEventListener("click", () => {
+    document.querySelectorAll("#B .tabs button").forEach(x => x.setAttribute("aria-pressed", x === b));
+    document.querySelectorAll("#B .panel").forEach(p => p.classList.toggle("on", p.id === b.dataset.panel));
+  }));
+
+  // Variant C: build the WhatsApp message from the choices
+  function updateC() {
+    const m = document.querySelector('#C input[name="motivo"]:checked').value;
+    const c = document.querySelector('#C input[name="cuando"]:checked').value;
+    const msg = `Hola, vi tu página. Me gustaría agendar una primera sesión sobre ${m}, de preferencia ${c}.`;
+    document.getElementById("c-preview").textContent = "“" + msg + "”";
+    const send = document.getElementById("c-send");
+    send.href = WA + "?text=" + encodeURIComponent(msg); send.target = "_blank"; send.rel = "noopener";
+  }
+  document.querySelectorAll("#C input").forEach(i => i.addEventListener("change", updateC));
+  updateC();
+
+  // Prototype switcher
+  const KEYS = ["A", "B", "C"];
+  function show(k) {
+    KEYS.forEach(x => document.getElementById(x).classList.toggle("on", x === k));
+    document.getElementById("label").textContent = k + " (" + document.getElementById(k).dataset.name + ")";
+    try { const u = new URL(location.href); u.searchParams.set("variant", k); history.replaceState(null, "", u); } catch (e) {}
+    window.scrollTo(0, 0);
+  }
+  let cur = new URLSearchParams(location.search).get("variant");
+  if (!KEYS.includes(cur)) cur = "A";
+  const step = d => { cur = KEYS[(KEYS.indexOf(cur) + d + KEYS.length) % KEYS.length]; show(cur); };
+  document.getElementById("prev").onclick = () => step(-1);
+  document.getElementById("next").onclick = () => step(1);
+  addEventListener("keydown", e => {
+    if (e.target.closest("input, textarea, [contenteditable]")) return;
+    if (e.key === "ArrowLeft") step(-1);
+    if (e.key === "ArrowRight") step(1);
+  });
+  show(cur);
+</script>
+</body>
+</html>
