@@ -17,3 +17,7 @@ Settled in grilling rounds with the owner. Newest last.
 | 11 | The interview runs in eight blocks, in order (see `docs/FRAMEWORK.md`). | The goal comes early because it decides what the rest must support. |
 | 12 | A client may skip at most 3 blocks. | Flexibility without an empty page. |
 | 13 | Anything missing gets marked placeholder text or stock photos; nothing goes to production until the client approves the finished page. | A complete draft sooner, nothing unapproved live. |
+| 14 | Blocks 1 (Business), 2 (Goal) and 7 (Contact and legal) cannot be skipped. | Without them there is no page. |
+| 15 | The interview starts in Spanish; the client can switch to English at any time. | Most clients write Spanish; the switch costs nothing. |
+| 16 | Clients are anonymous in the repo (`client-01`, ...) and to the interviewer. | Avoids biasing the suggestions. |
+| 17 | The whole interview asks at most 12 questions, 8 ideally: one per block, in two messages. | A client answers it from a phone in a few minutes. |
