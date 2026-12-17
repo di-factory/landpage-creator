@@ -33,3 +33,7 @@ Settled in grilling rounds with the owner. Newest last.
 | 27 | Two rounds of changes are included; more is a new request. | A page must get finished. |
 | 28 | client-01 gets a Vercel preview through the owner's Vercel connection. | Also tests the agent's publishing step. |
 | 29 | Before building the agent, a second simulated client of a different type (client-02). | One example would teach the agent one profession. |
+| 30 | From client-02: question 1 lists its parts (name, what you do, where) so none is dropped; health asks which cases they do not attend; contact asks days and hours. | The first answer was only a name; hours came without days. |
+| 31 | When the client has no logo, the agent proposes three wordmark logos (`logos.html`) and uses one, marked for approval. | Clients ask us to design it. |
+| 32 | A mental-health page whose professional does not attend suicide risk carries the national crisis line, recommended and approved by the client. | Visitors in crisis must find help even where the professional cannot give it. |
+| 33 | The closing round offers fixed recommendations (crisis line, price wording, publish only the neighbourhood) answerable with "sí a todo". | client-02 settled six items in one reply. |

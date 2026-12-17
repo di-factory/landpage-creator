@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kena, Psicóloga | Terapia cognitivo-conductual en Tetelpan y en línea | CDMX sur</title>
+<meta name="description" content="Kena, psicóloga con maestría en Educación Emocional. Terapia cognitivo-conductual en consultorio en Tetelpan (CDMX sur) y en línea. Escríbeme por WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kena, Psicóloga: un espacio seguro para ti">
+<meta property="og:description" content="Terapia cognitivo-conductual en Tetelpan y en línea. Escríbeme por WhatsApp.">
+<meta name="theme-color" content="#2f2a26">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23faf5ee'/%3E%3Cpath d='M9 27V15a7 7 0 0 1 14 0v12' fill='none' stroke='%23c0674a' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='18' r='2.5' fill='%236f8f7a'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --ink: #2f2a26; --muted: #6b625a; --bg: #faf5ee; --panel: #2f2a26; --panel-ink: #faf5ee;
+    --clay: #c0674a; --sage: #6f8f7a; --line: #e4d9cc; --soft: #f1e6da; --wa: #1f9d55; --card: #fff;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: var(--ink); background: var(--bg); }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid #f5a524; outline-offset: 2px; }
+  h1, h2, h3 { line-height: 1.25; }
+  h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; }
+
+  .ph { outline: 2px dashed #d97706; outline-offset: 3px; position: relative; }
+  .ph::after { content: "Por aprobar"; position: absolute; top: -.75em; right: .5em; font: 600 11px/1.6 system-ui;
+    background: #d97706; color: #fff; padding: 0 .5em; border-radius: 4px; }
+  #draft { display: none; background: #d97706; color: #fff; text-align: center; font-size: .9rem; padding: .5em 1em; }
+  #draft.on { display: block; }
+
+  .btn-wa { display: inline-flex; align-items: center; justify-content: center; gap: .5em; background: var(--wa); color: #fff;
+    text-decoration: none; font-weight: 600; padding: .9em 1.4em; border-radius: 999px; font-size: 1rem;
+    box-shadow: 0 6px 18px rgba(31,157,85,.3); }
+  .btn-wa:hover { filter: brightness(1.08); }
+  .btn-wa svg { width: 1.2em; height: 1.2em; fill: currentColor; flex: none; }
+
+  .layout { display: grid; grid-template-columns: 380px 1fr; min-height: 100vh; }
+
+  aside { position: sticky; top: 0; height: 100vh; background: var(--panel); color: var(--panel-ink); padding: 36px 32px;
+    display: flex; flex-direction: column; gap: 16px; overflow-y: auto; }
+  .logo { width: 230px; }
+  .portrait { width: 100%; aspect-ratio: 4/3; border-radius: 18px; display: grid; place-items: center; text-align: center; font-size: 13px;
+    background: linear-gradient(160deg, #c99a84, #8a6a5a); color: rgba(255,255,255,.9); }
+  .role { margin: 0; color: #d9cfc4; }
+  .tags { display: flex; gap: 8px; flex-wrap: wrap; list-style: none; padding: 0; margin: 0; }
+  .tags li { background: rgba(255,255,255,.1); padding: .3em .8em; border-radius: 999px; font-size: .85rem; }
+  .licence { font-size: .9rem; margin: 0; }
+  aside .btn-wa { margin-top: auto; }
+
+  main { padding: 48px clamp(24px, 5vw, 72px) 64px; max-width: 860px; }
+  main h2 { font-size: 1.7rem; margin: 56px 0 16px; }
+
+  .booker { background: var(--card); border-radius: 20px; padding: 28px; box-shadow: 0 8px 30px rgba(47,42,38,.07); }
+  .booker h2 { margin: 0 0 4px; }
+  .booker .hint { color: var(--muted); margin: 0 0 20px; }
+  fieldset { border: 0; padding: 0; margin: 0 0 20px; }
+  legend { font-weight: 600; margin-bottom: 10px; }
+  .chips { display: flex; gap: 10px; flex-wrap: wrap; }
+  .chips label { position: relative; border: 1.5px solid var(--line); border-radius: 12px; padding: .55em 1em; cursor: pointer; background: #fff; }
+  .chips label small { display: block; color: var(--muted); font-size: .8rem; font-weight: 400; }
+  .chips input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
+  .chips label:has(input:checked) { border-color: var(--clay); background: var(--soft); font-weight: 700; }
+  .chips label:has(input:focus-visible) { outline: 3px solid #f5a524; outline-offset: 2px; }
+  .preview { background: #e9f7ef; border-radius: 12px; padding: 12px 16px; font-size: .95rem; margin: 0 0 16px; }
+  .preview small { display: block; color: var(--muted); font-size: .8rem; }
+
+  .safe { background: var(--soft); border-radius: 20px; padding: 28px; }
+  .safe h2 { margin-top: 0; }
+  .safe ul { margin: 0; padding-left: 1.2em; }
+  .safe li { margin-bottom: .5em; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .box { background: var(--card); border-radius: 16px; padding: 20px 22px; }
+  .box h3 { margin: 0 0 6px; font-size: 1.1rem; }
+  .box p { margin: 0; }
+  .box .where { color: var(--muted); font-size: .9rem; margin-top: 8px; }
+
+  .photo { aspect-ratio: 16/7; border-radius: 18px; display: grid; place-items: center; text-align: center; font-size: 14px;
+    background: linear-gradient(160deg, #b9cbbf, #6f8f7a); color: rgba(255,255,255,.95); margin-top: 16px; }
+
+  .steps { list-style: none; padding: 0; margin: 0; counter-reset: s; display: grid; gap: 12px; }
+  .steps li { counter-increment: s; background: var(--card); border-radius: 16px; padding: 18px 22px 18px 72px; position: relative; }
+  .steps li::before { content: counter(s); position: absolute; left: 20px; top: 18px; width: 34px; height: 34px; border-radius: 50%;
+    background: var(--soft); color: var(--clay); font-weight: 700; display: grid; place-items: center; }
+
+  details { background: var(--card); border-radius: 14px; padding: 16px 20px; margin-bottom: 10px; }
+  summary { font-weight: 600; cursor: pointer; }
+  details p { margin: 10px 0 0; }
+
+  .crisis { margin-top: 48px; border-left: 4px solid var(--clay); background: var(--card); border-radius: 0 14px 14px 0; padding: 16px 20px; }
+  .crisis a { font-weight: 700; }
+
+  footer { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line); font-size: .9rem; color: var(--muted);
+    display: flex; flex-wrap: wrap; gap: 8px 24px; }
+
+  .mobile-bar { display: none; }
+  @media (max-width: 860px) {
+    .layout { grid-template-columns: 1fr; }
+    aside { position: static; height: auto; padding: 28px 22px; }
+    aside .btn-wa { display: none; }
+    .portrait { aspect-ratio: 16/9; }
+    .grid2 { grid-template-columns: 1fr; }
+    main { padding: 32px 20px 120px; }
+    .mobile-bar { display: block; position: fixed; left: 0; right: 0; bottom: 0; padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+      background: rgba(250,245,238,.95); backdrop-filter: blur(6px); box-shadow: 0 -4px 20px rgba(47,42,38,.1); z-index: 10; }
+    .mobile-bar .btn-wa { width: 100%; }
+  }
+</style>
+</head>
+<body>
+<div id="draft" role="status">Borrador: los recuadros naranjas son provisionales y deben aprobarse antes de publicar.</div>
+
+<div class="layout">
+  <aside>
+    <div class="ph" style="width:max-content"><svg class="logo" viewBox="0 0 300 120" role="img" aria-label="Kena, Psicóloga">
+      <path d="M40 96V60a26 26 0 0 1 52 0v36" fill="none" stroke="#e39a7f" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="66" cy="70" r="7" fill="#a9c4b2"/>
+      <text x="110" y="72" font-family="Georgia, serif" font-size="40" fill="#faf5ee">Kena</text>
+      <text x="112" y="94" font-family="system-ui, sans-serif" font-size="12" letter-spacing="4" fill="#d9cfc4">PSICÓLOGA</text>
+    </svg></div>
+    <div class="portrait ph" role="img" aria-label="Foto de ejemplo">Foto de ejemplo<br>(tu retrato con buena luz)</div>
+    <p class="role">Terapia cognitivo-conductual · Maestría en Educación Emocional · 5 años de experiencia</p>
+    <ul class="tags" aria-label="Modalidades">
+      <li>Consultorio en Tetelpan</li><li>En línea</li>
+    </ul>
+    <p class="licence ph">Cédula profesional [número]</p>
+    <a class="btn-wa js-wa" href="#"><svg aria-hidden="true"><use href="#wa-icon"/></svg>Escríbeme por WhatsApp</a>
+  </aside>
+
+  <main>
+    <section class="booker" aria-labelledby="agenda-title">
+      <h2 id="agenda-title">Escríbeme y encontramos tu horario</h2>
+      <p class="hint">Elige tres cosas y te escribimos el mensaje. Solo tienes que enviarlo.</p>
+      <fieldset>
+        <legend>¿Qué te gustaría trabajar?</legend>
+        <div class="chips ph">
+          <label><input type="radio" name="motivo" value="ansiedad" checked>Ansiedad</label>
+          <label><input type="radio" name="motivo" value="estrés">Estrés</label>
+          <label><input type="radio" name="motivo" value="manejo de mis emociones">Mis emociones</label>
+          <label><input type="radio" name="motivo" value="mis relaciones">Relaciones</label>
+          <label><input type="radio" name="motivo" value="otro tema">Otra cosa</label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>¿Dónde prefieres?</legend>
+        <div class="chips">
+          <label><input type="radio" name="donde" value="en consultorio" checked>En consultorio<small>Tetelpan</small></label>
+          <label><input type="radio" name="donde" value="en línea">En línea<small>Videollamada</small></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>¿Cuándo te acomoda?</legend>
+        <div class="chips">
+          <label><input type="radio" name="cuando" value="por la mañana" checked>Mañana<small>8:00 a 13:00</small></label>
+          <label><input type="radio" name="cuando" value="por la tarde">Tarde<small>18:15 a 20:15</small></label>
+        </div>
+      </fieldset>
+      <p class="preview" aria-live="polite"><small>Tu mensaje:</small><span id="msg"></span></p>
+      <a class="btn-wa" id="send" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa-icon"/></svg>Enviar por WhatsApp</a>
+    </section>
+
+    <section class="safe" aria-labelledby="seguro-title" style="margin-top:56px">
+      <h2 id="seguro-title">Un espacio seguro para ti</h2>
+      <ul>
+        <li><strong>Sin juicios.</strong> Aquí puedes hablar de lo que sientes tal como es.</li>
+        <li><strong>Confidencial.</strong> Lo que se habla en sesión se queda en sesión.</li>
+        <li><strong>A tu ritmo.</strong> Tú decides qué contar y cuándo.</li>
+        <li><strong>Con método.</strong> La terapia cognitivo-conductual te da herramientas concretas para tu día a día.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="como-title">
+      <h2 id="como-title">Dos formas de vernos</h2>
+      <div class="grid2">
+        <div class="box"><h3>En consultorio</h3><p>Un espacio tranquilo y privado en la colonia Tetelpan.</p>
+          <p class="where">Álvaro Obregón, CDMX sur. Te comparto la dirección exacta al agendar.</p></div>
+        <div class="box"><h3>En línea</h3><p>Por videollamada, desde un lugar tranquilo y privado. Sin traslados.</p>
+          <p class="where">Desde cualquier lugar.</p></div>
+      </div>
+      <div class="photo ph" role="img" aria-label="Foto de ejemplo del consultorio">Foto de ejemplo (tu consultorio)</div>
+    </section>
+
+    <section aria-labelledby="pasos-title">
+      <h2 id="pasos-title">Cómo empezar</h2>
+      <ol class="steps">
+        <li><strong>Escríbeme por WhatsApp.</strong> Cuéntame brevemente qué te gustaría trabajar.</li>
+        <li><strong>Elegimos horario y modalidad.</strong> En consultorio o en línea, como te acomode.</li>
+        <li><strong>Primera sesión.</strong> Nos conocemos y vemos juntas o juntos por dónde empezar. No tienes que llegar con nada preparado.</li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="faq-title">
+      <h2 id="faq-title">Preguntas frecuentes</h2>
+      <details><summary>¿Cuánto cuesta una sesión?</summary>
+        <p>Pregúntame por costos y opciones por WhatsApp; con gusto te explico.</p></details>
+      <details><summary>¿Qué es la terapia cognitivo-conductual?</summary>
+        <p>Es un enfoque práctico: trabajamos cómo tus pensamientos, emociones y acciones se relacionan, y practicamos herramientas que puedes usar desde la primera semana.</p></details>
+      <details><summary>¿Lo que cuento es confidencial?</summary>
+        <p>Sí. Todo lo que se habla en sesión es confidencial, por ética profesional.</p></details>
+      <details><summary>¿Funciona igual en línea que en consultorio?</summary>
+        <p>Sí. La terapia por videollamada funciona muy bien; elige la que te resulte más cómoda.</p></details>
+    </section>
+
+    <div class="crisis" role="note" aria-label="Ayuda en crisis">
+      Si estás en crisis o piensas en hacerte daño, llama ahora a la <strong>Línea de la Vida</strong>:
+      <a href="tel:8009112000">800 911 2000</a>, gratuita, las 24 horas.
+    </div>
+
+    <footer>
+      <span><span class="ph">[Días por confirmar]</span> 8:00 a 13:00 y 18:15 a 20:15</span>
+      <span>WhatsApp <a class="js-wa" href="#"><span class="js-phone"></span></a></span>
+      <a href="aviso-de-privacidad.html" class="ph">Aviso de privacidad</a>
+    </footer>
+  </main>
+</div>
+
+<div class="mobile-bar"><a class="btn-wa js-wa" href="#"><svg aria-hidden="true"><use href="#wa-icon"/></svg>Escríbeme por WhatsApp</a></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa-icon" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3Z"/></symbol></svg>
+
+<script>
+  // Client data: clients/client-02/answers.md
+  const PHONE = "5554139344";
+  const WA = "https://wa.me/52" + PHONE;
+  const wa = text => WA + "?text=" + encodeURIComponent(text);
+
+  document.querySelectorAll(".js-wa").forEach(a => {
+    a.href = wa("Hola Kena, vi tu página y me gustaría agendar una sesión."); a.target = "_blank"; a.rel = "noopener";
+  });
+  document.querySelectorAll(".js-phone").forEach(s => s.textContent = PHONE.replace(/(\d{2})(\d{4})(\d{4})/, "$1 $2 $3"));
+
+  function update() {
+    const v = n => document.querySelector(`input[name="${n}"]:checked`).value;
+    const text = `Hola Kena, vi tu página. Me gustaría agendar una primera sesión ${v("donde")} sobre ${v("motivo")}, de preferencia ${v("cuando")}.`;
+    document.getElementById("msg").textContent = text;
+    document.getElementById("send").href = wa(text);
+  }
+  document.querySelectorAll(".booker input").forEach(i => i.addEventListener("change", update));
+  update();
+
+  if (document.querySelector(".ph")) document.getElementById("draft").classList.add("on");
+</script>
+</body>
+</html>
