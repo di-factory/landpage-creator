@@ -8,12 +8,12 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Kena, Psicóloga: un espacio seguro para ti">
 <meta property="og:description" content="Terapia cognitivo-conductual en Tetelpan y en línea. Escríbeme por WhatsApp.">
-<meta name="theme-color" content="#2f2a26">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23faf5ee'/%3E%3Cpath d='M9 27V15a7 7 0 0 1 14 0v12' fill='none' stroke='%23c0674a' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='18' r='2.5' fill='%236f8f7a'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#1f3a5f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23f4f8fc'/%3E%3Cpath d='M9 27V15a7 7 0 0 1 14 0v12' fill='none' stroke='%232f6db3' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='18' r='2.5' fill='%237fb0dc'/%3E%3C/svg%3E">
 <style>
   :root {
-    --ink: #2f2a26; --muted: #6b625a; --bg: #faf5ee; --panel: #2f2a26; --panel-ink: #faf5ee;
-    --clay: #c0674a; --sage: #6f8f7a; --line: #e4d9cc; --soft: #f1e6da; --wa: #1f9d55; --card: #fff;
+    --ink: #1c2b3f; --muted: #56677d; --bg: #f4f8fc; --panel: #1f3a5f; --panel-ink: #f4f8fc;
+    --clay: #2f6db3; --sage: #7fb0dc; --line: #d3e0ee; --soft: #e3edf8; --wa: #1f9d55; --card: #fff;
   }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
@@ -41,8 +41,8 @@
     display: flex; flex-direction: column; gap: 16px; overflow-y: auto; }
   .logo { width: 230px; }
   .portrait { width: 100%; aspect-ratio: 4/3; border-radius: 18px; display: grid; place-items: center; text-align: center; font-size: 13px;
-    background: linear-gradient(160deg, #c99a84, #8a6a5a); color: rgba(255,255,255,.9); }
-  .role { margin: 0; color: #d9cfc4; }
+    background: linear-gradient(160deg, #8fb3da, #3f6894); color: rgba(255,255,255,.9); }
+  .role { margin: 0; color: #c6d6e8; }
   .tags { display: flex; gap: 8px; flex-wrap: wrap; list-style: none; padding: 0; margin: 0; }
   .tags li { background: rgba(255,255,255,.1); padding: .3em .8em; border-radius: 999px; font-size: .85rem; }
   .licence { font-size: .9rem; margin: 0; }
@@ -51,7 +51,7 @@
   main { padding: 48px clamp(24px, 5vw, 72px) 64px; max-width: 860px; }
   main h2 { font-size: 1.7rem; margin: 56px 0 16px; }
 
-  .booker { background: var(--card); border-radius: 20px; padding: 28px; box-shadow: 0 8px 30px rgba(47,42,38,.07); }
+  .booker { background: var(--card); border-radius: 20px; padding: 28px; box-shadow: 0 8px 30px rgba(28,43,63,.07); }
   .booker h2 { margin: 0 0 4px; }
   .booker .hint { color: var(--muted); margin: 0 0 20px; }
   fieldset { border: 0; padding: 0; margin: 0 0 20px; }
@@ -77,7 +77,7 @@
   .box .where { color: var(--muted); font-size: .9rem; margin-top: 8px; }
 
   .photo { aspect-ratio: 16/7; border-radius: 18px; display: grid; place-items: center; text-align: center; font-size: 14px;
-    background: linear-gradient(160deg, #b9cbbf, #6f8f7a); color: rgba(255,255,255,.95); margin-top: 16px; }
+    background: linear-gradient(160deg, #bcd4ee, #7fb0dc); color: rgba(255,255,255,.95); margin-top: 16px; }
 
   .steps { list-style: none; padding: 0; margin: 0; counter-reset: s; display: grid; gap: 12px; }
   .steps li { counter-increment: s; background: var(--card); border-radius: 16px; padding: 18px 22px 18px 72px; position: relative; }
@@ -103,7 +103,7 @@
     .grid2 { grid-template-columns: 1fr; }
     main { padding: 32px 20px 120px; }
     .mobile-bar { display: block; position: fixed; left: 0; right: 0; bottom: 0; padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
-      background: rgba(250,245,238,.95); backdrop-filter: blur(6px); box-shadow: 0 -4px 20px rgba(47,42,38,.1); z-index: 10; }
+      background: rgba(244,248,252,.95); backdrop-filter: blur(6px); box-shadow: 0 -4px 20px rgba(28,43,63,.1); z-index: 10; }
     .mobile-bar .btn-wa { width: 100%; }
   }
 </style>
@@ -114,10 +114,10 @@
 <div class="layout">
   <aside>
     <div class="ph" style="width:max-content"><svg class="logo" viewBox="0 0 300 120" role="img" aria-label="Kena, Psicóloga">
-      <path d="M40 96V60a26 26 0 0 1 52 0v36" fill="none" stroke="#e39a7f" stroke-width="7" stroke-linecap="round"/>
-      <circle cx="66" cy="70" r="7" fill="#a9c4b2"/>
-      <text x="110" y="72" font-family="Georgia, serif" font-size="40" fill="#faf5ee">Kena</text>
-      <text x="112" y="94" font-family="system-ui, sans-serif" font-size="12" letter-spacing="4" fill="#d9cfc4">PSICÓLOGA</text>
+      <path d="M40 96V60a26 26 0 0 1 52 0v36" fill="none" stroke="#9cc4ea" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="66" cy="70" r="7" fill="#ffffff"/>
+      <text x="110" y="72" font-family="Georgia, serif" font-size="40" fill="#f4f8fc">Kena</text>
+      <text x="112" y="94" font-family="system-ui, sans-serif" font-size="12" letter-spacing="4" fill="#c6d6e8">PSICÓLOGA</text>
     </svg></div>
     <div class="portrait ph" role="img" aria-label="Foto de ejemplo">Foto de ejemplo<br>(tu retrato con buena luz)</div>
     <p class="role">Terapia cognitivo-conductual · Maestría en Educación Emocional · 5 años de experiencia</p>

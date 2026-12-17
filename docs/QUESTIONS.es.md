@@ -69,7 +69,8 @@ Puedes contestar "paso" en estas preguntas; lo que falte lo cubriremos con un ej
   - _Otro:_ 2-3 comentarios de clientes y cifras de las que estés orgulloso.
 - **Imagen** 📸 Envíanos tu **logo** (si no tienes, te proponemos opciones) y de **3 a 8 fotos**: _salud:_ tú y tu consultorio;
   _servicios:_ tu equipo y tus trabajos; _profesionales:_ tú y tu oficina; _comercios:_ tus
-  productos y tu local. Si tienes colores de marca o una página que te guste, dinos cuáles.
+  productos y tu local. Si tienes colores de marca o una página que te guste, dinos cuáles. Si no, elige un estilo:
+  **azul** (calma, confianza), **verde** (natural, fresco) o **cálido** (tierra, cercanía).
 
 ## Mensaje 4: contacto (obligatoria) + idioma y dominio
 

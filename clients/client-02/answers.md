@@ -28,3 +28,8 @@ untested on another type.
   ("pregúntame por costos") instead of leaving it out.
 - The closing "what is missing" round worked: one message, "sí a todo" plus two facts.
 - Hours came without days: ask "días y horas".
+
+## Review rounds (2 included)
+
+1. "No me gustan los colores, prefiero el azul": page and logos moved from clay and sage to
+   blues (deep blue panel, mid blue accents, light blue backgrounds).

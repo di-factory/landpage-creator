@@ -37,3 +37,4 @@ Settled in grilling rounds with the owner. Newest last.
 | 31 | When the client has no logo, the agent proposes three wordmark logos (`logos.html`) and uses one, marked for approval. | Clients ask us to design it. |
 | 32 | A mental-health page whose professional does not attend suicide risk carries the national crisis line, recommended and approved by the client. | Visitors in crisis must find help even where the professional cannot give it. |
 | 33 | The closing round offers fixed recommendations (crisis line, price wording, publish only the neighbourhood) answerable with "sí a todo". | client-02 settled six items in one reply. |
+| 34 | When the client has no brand colours, the look question offers a choice of palettes (for example blue, green, warm) shown with the logo proposals. | client-02 rejected the colours we picked; one question up front saves a review round. |
