@@ -29,3 +29,7 @@ Settled in grilling rounds with the owner. Newest last.
 | 23 | Placeholders carry the `ph` class ("Por aprobar"); while any remain, the page shows a draft banner. | The page itself says it is not ready for production. |
 | 24 | When the client has no privacy notice, a basic draft is generated, marked as not legal advice, for the client to complete and review. | Health pages handle sensitive data; a link must exist before publishing. |
 | 25 | From the client-01 simulation: question 1 asks the name; a booking goal is followed by "how do they book"; the interview ends by listing what is still missing, using the spare questions. | The name was never asked; grouped questions got partial answers; "agendar" needed a how. |
+| 26 | The client reviews a private Vercel preview (not production) and answers "aprobado" or lists changes. | They see exactly what will go live. |
+| 27 | Two rounds of changes are included; more is a new request. | A page must get finished. |
+| 28 | client-01 gets a Vercel preview through the owner's Vercel connection. | Also tests the agent's publishing step. |
+| 29 | Before building the agent, a second simulated client of a different type (client-02). | One example would teach the agent one profession. |
