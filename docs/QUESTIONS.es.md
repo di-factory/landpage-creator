@@ -7,11 +7,15 @@
 ¡Hola! 👋 Vamos a crear la página web de tu negocio. Te haré pocas preguntas, en varios
 mensajes cortos. Si prefieres inglés, dímelo cuando quieras.
 
-**1.** ¿A qué te dedicas y en qué ciudad o zona trabajas?
+**1.** ¿Cómo te llamas (o cómo se llama tu negocio), a qué te dedicas y en qué ciudad o zona trabajas?
 **2.** Cuando alguien visite tu página, ¿qué quieres que haga? Por ejemplo: escribirte por
 WhatsApp, llamarte, agendar una cita o comprar.
 
 ## Mensaje 2: confirmación (todos) + oferta y cliente (según tipo)
+
+**Si el objetivo es agendar:** ¿Cómo prefieres que te agenden: por WhatsApp, por llamada o con
+un calendario en línea (como Calendly o Google Calendar)? _Te recomendamos WhatsApp: es lo
+más fácil y tú confirmas cada cita. Si estás de acuerdo, responde "WhatsApp"._
 
 **Confirmación:** Entiendo que eres [profesión/negocio] en [zona] y que quieres que tus
 visitantes [objetivo]. ¿Es correcto?
@@ -70,3 +74,12 @@ Puedes contestar "paso" en estas preguntas; lo que falte lo cubriremos con un ej
   un dominio (por ejemplo, _tunegocio.com_)? _Te recomendamos: solo en español y, si no
   tienes dominio, empezar con una dirección gratuita y comprarlo después. Si estás de
   acuerdo, responde "sí"._
+
+## Cierre: lo que falta
+
+Antes de construir, lista en un solo mensaje lo que quedó sin contestar en las preguntas que
+el cliente sí respondió (por ejemplo precio, horario, redes, dominio), usando las preguntas
+que quedan del presupuesto:
+
+¡Ya casi! Me faltan estos datos para completar tu página: [lista]. Contesta los que tengas;
+lo demás lo dejamos marcado para que lo revises.

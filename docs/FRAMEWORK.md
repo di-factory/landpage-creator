@@ -30,10 +30,11 @@ Decided from the first answer, confirmed in the second message.
 
 | Message | Questions | Blocks |
 |---|---|---|
-| 1 | What do you do and where? What should a visitor do? | 1, 2 |
-| 2 | Confirm the type; the type's offer and audience questions | 1, 3, 4 |
+| 1 | Your name, what you do and where? What should a visitor do? | 1, 2 |
+| 2 | Confirm the type; for bookings, how they book; the type's offer and audience questions | 1, 2, 3, 4 |
 | 3 | The type's trust question; look and photos | 5, 6 |
 | 4 | Contact and legal; language and domain | 7, 8 |
+| 5 | Only if needed: what is still missing from answered questions | any |
 
 The wording for each type, in Spanish, is in `docs/QUESTIONS.es.md`.
 
