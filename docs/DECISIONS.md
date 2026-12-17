@@ -21,3 +21,7 @@ Settled in grilling rounds with the owner. Newest last.
 | 15 | The interview starts in Spanish; the client can switch to English at any time. | Most clients write Spanish; the switch costs nothing. |
 | 16 | Clients are anonymous in the repo (`client-01`, ...) and to the interviewer. | Avoids biasing the suggestions. |
 | 17 | The whole interview asks at most 12 questions, 8 ideally: one per block, in two messages. | A client answers it from a phone in a few minutes. |
+| 18 | Replaces 17. The interview goes step by step: the first message asks only what the client does (and where) and what the page should get visitors to do. | Each later question depends on the business type. |
+| 19 | Five business types, each with its own questions: health and wellbeing, home and field services, professional services, shops and food, other. A type is added when a real client fits none. | A psychologist's page and a plumber's page need different things. |
+| 20 | The second message confirms the type explicitly ("Entiendo que eres..."), as a question of its own. | Being understood matters more than one question saved. |
+| 21 | About 4 messages of 2-3 questions, each chosen from the answers so far. About 9 questions; 12 is a soft cap, two or three over is fine. | Short messages get answers. |
