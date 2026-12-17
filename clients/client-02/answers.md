@@ -33,3 +33,5 @@ untested on another type.
 
 1. "No me gustan los colores, prefiero el azul": page and logos moved from clay and sage to
    blues (deep blue panel, mid blue accents, light blue backgrounds).
+2. "Busca otro logo": three new proposals (4 Psi, 5 Burbuja, 6 Ola), with the first three kept
+   below; the page uses option 4. That was the last included round of changes.
