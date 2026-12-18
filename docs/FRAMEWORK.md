@@ -30,6 +30,7 @@ Decided from the first answer, confirmed in the second message.
 
 | Message | Questions | Blocks |
 |---|---|---|
+| 0 | Welcome: how long it takes, what to gather, "paso", preview and 2 change rounds, English on request | none |
 | 1 | Your name, what you do and where? What should a visitor do? | 1, 2 |
 | 2 | Confirm the type; for bookings, how they book; the type's offer and audience questions | 1, 2, 3, 4 |
 | 3 | The type's trust question; look and photos | 5, 6 |

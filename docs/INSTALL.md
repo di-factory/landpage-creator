@@ -66,7 +66,8 @@ Paste this to Claude to start (change the number):
 
 What happens next:
 
-1. **Interview.** Claude writes message 1. You send it to the client (WhatsApp or email)
+1. **Interview.** Claude writes the welcome note (message 0, signed with your name) and
+   message 1. You send it to the client (WhatsApp or email)
    and paste back the reply. About 4 to 6 messages, about 9 questions. The client can
    answer "paso" on up to 3 optional blocks, and "sí a todo" to accept the recommendations.
 2. **Build.** Claude builds `clients/client-NN/index.html` and, when needed, `logos.html`

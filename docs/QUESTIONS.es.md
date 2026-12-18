@@ -2,10 +2,24 @@
 
 `[...]` se rellena con lo que el cliente ya contestó.
 
+## Mensaje 0: bienvenida (todos, justo antes del mensaje 1)
+
+`[Tu nombre]` es quien de Di-Factory lleva el proyecto.
+
+¡Hola! 👋 Soy [Tu nombre], de Di-Factory. Vamos a crear la página web de tu negocio, y solo
+necesitas contestar unos mensajes cortos por aquí.
+
+⏱️ Son unas 9 preguntas en 4 o 5 mensajes; cada uno se contesta en pocos minutos.
+📸 Ve juntando: tu logo (si tienes), de 3 a 8 fotos con buena luz (tuyas, de tu local o de tu
+trabajo) y tus datos de contacto. Si tu profesión tiene cédula o certificaciones, tenlas a mano.
+⏭️ Si algo no lo sabes, contesta "paso" y te proponemos un texto o una imagen.
+✅ Antes de publicar te mandamos una vista previa. Puedes pedir hasta 2 rondas de cambios, y
+nada se publica sin tu aprobación.
+🌐 Si prefieres que sigamos en inglés, dímelo cuando quieras.
+
 ## Mensaje 1 (todos)
 
-¡Hola! 👋 Vamos a crear la página web de tu negocio. Te haré pocas preguntas, en varios
-mensajes cortos. Si prefieres inglés, dímelo cuando quieras.
+Empecemos 🙂
 
 **1.** Cuéntame de ti, en una línea:
    a) ¿Cómo te llamas (o cómo se llama tu negocio)?
