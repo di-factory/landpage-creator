@@ -10,4 +10,4 @@ Two phases:
 2. **As an agent**: package that framework as an independent agent that runs the interview
    with the client and produces and publishes the page.
 
-Decisions so far: `docs/DECISIONS.md`.
+Install and use it: `docs/INSTALL.md`. Decisions so far: `docs/DECISIONS.md`.
