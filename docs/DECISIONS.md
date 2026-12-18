@@ -46,3 +46,4 @@ Settled in grilling rounds with the owner. Newest last.
 | 40 | From client-03, the first run of the packaged skill: a "call me" goal puts a call button first and WhatsApp second; the template supports both. | The template only knew WhatsApp. |
 | 41 | Examples in questions never contain realistic phone numbers or addresses; an answer that matches an example is flagged for confirmation. | The plumber's "number" was the one from our example. |
 | 42 | Emergency services lead with response time and hours, and get a "what do I do meanwhile" FAQ. | It is what someone with a leak is looking for. |
+| 43 | Vercel review copies are created protected (Vercel Authentication on all deployments) before the first deploy; the skill says so. | The first deployment of a new project is production and its short address is public: client-01 to 03 were public for about a minute on 2026-12-18 until protection was turned on. |

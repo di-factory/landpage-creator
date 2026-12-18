@@ -93,6 +93,12 @@ writes the WhatsApp message):
   publish a page with the draft banner.
 - Default host: Vercel, if the user has it connected; otherwise give the files and short
   instructions for their host. Until they buy a domain, a free address is fine.
+- **Vercel previews:** a new project's first deployment is *production*, and its short
+  address (`<project>.vercel.app`) is public, whatever target you ask for. So create the
+  project first with Vercel Authentication on everything (`ssoProtection.deploymentType:
+  "all"`), then deploy, then check the short address answers with a redirect to Vercel's
+  login before sharing anything. Share links for review expire in about a day; test one in
+  a fresh browser before sending it to the client.
 
 ## Files (Claude Code)
 
