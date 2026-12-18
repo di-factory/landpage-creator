@@ -48,7 +48,12 @@
 
   .btn-wa { display: inline-flex; align-items: center; justify-content: center; gap: .5em; background: var(--wa); color: #fff;
     text-decoration: none; font-weight: 600; padding: .9em 1.4em; border-radius: 999px; font-size: 1rem; box-shadow: 0 6px 18px rgba(31,157,85,.3); }
-  .btn-wa:hover { filter: brightness(1.08); }
+  .btn-wa:hover, .btn-call:hover { filter: brightness(1.08); }
+  /* Call button: the primary action when the goal is "que me llamen"; WhatsApp then comes second. */
+  .btn-call { display: inline-flex; align-items: center; justify-content: center; gap: .5em; background: var(--accent); color: #fff;
+    text-decoration: none; font-weight: 700; padding: .9em 1.4em; border-radius: 999px; font-size: 1rem; box-shadow: 0 6px 18px rgba(0,0,0,.2); }
+  .btn-call svg { width: 1.2em; height: 1.2em; fill: currentColor; flex: none; }
+  .actions { display: flex; flex-direction: column; gap: 10px; }
   .btn-wa svg { width: 1.2em; height: 1.2em; fill: currentColor; flex: none; }
 
   .layout { display: grid; grid-template-columns: 380px 1fr; min-height: 100vh; }
@@ -62,7 +67,8 @@
   .tags { display: flex; gap: 8px; flex-wrap: wrap; list-style: none; padding: 0; margin: 0; }
   .tags li { background: rgba(255,255,255,.12); padding: .3em .8em; border-radius: 999px; font-size: .85rem; }
   .licence { font-size: .9rem; margin: 0; }
-  aside.side .btn-wa { margin-top: auto; }
+  aside.side .btn-wa, aside.side .actions { margin-top: auto; }
+  aside.side .actions .btn-wa { margin-top: 0; }
 
   main { padding: 48px clamp(24px, 5vw, 72px) 64px; max-width: 860px; }
   main h2 { font-size: 1.7rem; margin: 56px 0 16px; }
@@ -116,7 +122,7 @@
   @media (max-width: 860px) {
     .layout { grid-template-columns: 1fr; }
     aside.side { position: static; height: auto; padding: 28px 22px; }
-    aside.side .btn-wa { display: none; }
+    aside.side .btn-wa, aside.side .actions { display: none; }
     .portrait { aspect-ratio: 16/9; }
     .grid2 { grid-template-columns: 1fr; }
     main { padding: 32px 20px 120px; }
@@ -140,6 +146,9 @@
     <ul class="tags" aria-label="{{TAGS_LABEL}}">{{TAGS_LI}}</ul>
     <!-- OPTIONAL: credentials line (health, professional services). -->
     <p class="licence">{{CREDENTIAL_LINE}}</p>
+    <!-- Goal WhatsApp: keep the WhatsApp button. Goal call: put
+         <a class="btn-call js-tel" href="#"><svg aria-hidden="true"><use href="#tel-icon"/></svg>Llamar ahora</a>
+         first, and the WhatsApp button second, both inside <div class="actions">. -->
     <a class="btn-wa js-wa" href="#"><svg aria-hidden="true"><use href="#wa-icon"/></svg>{{CTA_LABEL}}</a>
   </aside>
 
@@ -201,9 +210,10 @@
   </main>
 </div>
 
+<!-- Goal call: the bar holds the call button (and a short WhatsApp one) side by side. -->
 <div class="mobile-bar"><a class="btn-wa js-wa" href="#"><svg aria-hidden="true"><use href="#wa-icon"/></svg>{{CTA_LABEL}}</a></div>
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa-icon" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3Z"/></symbol></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="tel-icon" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1Z"/></symbol><symbol id="wa-icon" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3Z"/></symbol></svg>
 
 <script>
   // ---- Fill these ----
@@ -217,6 +227,7 @@
   const WA = "https://wa.me/" + COUNTRY_CODE + PHONE;
   const wa = text => WA + "?text=" + encodeURIComponent(text);
   document.querySelectorAll(".js-wa").forEach(a => { a.href = wa(DEFAULT_MSG); a.target = "_blank"; a.rel = "noopener"; });
+  document.querySelectorAll(".js-tel").forEach(a => a.href = "tel:+" + COUNTRY_CODE + PHONE);
   document.querySelectorAll(".js-phone").forEach(s => s.textContent = PHONE.replace(/(\d{2})(\d{4})(\d{4})$/, "$1 $2 $3"));
 
   function update() {

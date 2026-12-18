@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plomería Pedro | Fugas y destapes en Zapopan | Urgencias 24 h</title>
+<meta name="description" content="Plomero en Zapopan: fugas y destapes, urgencias las 24 horas, llego en 1 hora. 8 años de experiencia. Llama o manda WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Plomería Pedro: urgencias 24 h en Zapopan">
+<meta property="og:description" content="Fugas y destapes. Llego en 1 hora. Llama o manda WhatsApp.">
+<meta name="theme-color" content="#1f3a5f">
+<style>
+  /* Palettes (pick one, paste over :root):
+     azul:   --ink:#1c2b3f; --muted:#56677d; --bg:#f4f8fc; --panel:#1f3a5f; --panel-ink:#f4f8fc; --accent:#2f6db3; --line:#d3e0ee; --soft:#e3edf8;
+     verde:  --ink:#1f2d26; --muted:#5a6b62; --bg:#f5f8f5; --panel:#23312b; --panel-ink:#eef3ef; --accent:#4f7a66; --line:#d6e2da; --soft:#e4eee8;
+     cálido: --ink:#2f2a26; --muted:#6b625a; --bg:#faf5ee; --panel:#2f2a26; --panel-ink:#faf5ee; --accent:#c0674a; --line:#e4d9cc; --soft:#f1e6da;
+  */
+  :root { --ink:#1c2b3f; --muted:#56677d; --bg:#f4f8fc; --panel:#1f3a5f; --panel-ink:#f4f8fc; --accent:#2f6db3; --line:#d3e0ee; --soft:#e3edf8;
+          --wa:#1f9d55; --card:#fff; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: var(--ink); background: var(--bg); }
+  a { color: inherit; }
+  img { display: block; max-width: 100%; }
+  :focus-visible { outline: 3px solid #f5a524; outline-offset: 2px; }
+  h1, h2, h3 { line-height: 1.25; }
+  h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; }
+
+  /* Placeholders: visible until the client approves; a draft banner shows while any remain. */
+  .ph { outline: 2px dashed #d97706; outline-offset: 3px; position: relative; }
+  .ph::after { content: "Por aprobar"; position: absolute; top: -.75em; right: .5em; font: 600 11px/1.6 system-ui;
+    background: #d97706; color: #fff; padding: 0 .5em; border-radius: 4px; }
+  #draft { display: none; background: #d97706; color: #fff; text-align: center; font-size: .9rem; padding: .5em 1em; }
+  #draft.on { display: block; }
+
+  .btn-wa { display: inline-flex; align-items: center; justify-content: center; gap: .5em; background: var(--wa); color: #fff;
+    text-decoration: none; font-weight: 600; padding: .9em 1.4em; border-radius: 999px; font-size: 1rem; box-shadow: 0 6px 18px rgba(31,157,85,.3); }
+  .btn-wa:hover, .btn-call:hover { filter: brightness(1.08); }
+  /* Call button: the primary action when the goal is "que me llamen"; WhatsApp then comes second. */
+  .btn-call { display: inline-flex; align-items: center; justify-content: center; gap: .5em; background: var(--accent); color: #fff;
+    text-decoration: none; font-weight: 700; padding: .9em 1.4em; border-radius: 999px; font-size: 1rem; box-shadow: 0 6px 18px rgba(0,0,0,.2); }
+  .btn-call svg { width: 1.2em; height: 1.2em; fill: currentColor; flex: none; }
+  .actions { display: flex; flex-direction: column; gap: 10px; }
+  .btn-wa svg { width: 1.2em; height: 1.2em; fill: currentColor; flex: none; }
+
+  .layout { display: grid; grid-template-columns: 380px 1fr; min-height: 100vh; }
+  aside.side { position: sticky; top: 0; height: 100vh; background: var(--panel); color: var(--panel-ink); padding: 36px 32px;
+    display: flex; flex-direction: column; gap: 16px; overflow-y: auto; }
+  .logo { width: 230px; }
+  .portrait { width: 100%; aspect-ratio: 4/3; border-radius: 18px; object-fit: cover; }
+  div.portrait { display: grid; place-items: center; text-align: center; font-size: 13px; color: rgba(255,255,255,.9);
+    background: linear-gradient(160deg, color-mix(in srgb, var(--accent) 55%, #fff), var(--accent)); }
+  .role { margin: 0; opacity: .85; }
+  .tags { display: flex; gap: 8px; flex-wrap: wrap; list-style: none; padding: 0; margin: 0; }
+  .tags li { background: rgba(255,255,255,.12); padding: .3em .8em; border-radius: 999px; font-size: .85rem; }
+  .licence { font-size: .9rem; margin: 0; }
+  aside.side .btn-wa, aside.side .actions { margin-top: auto; }
+  aside.side .actions .btn-wa { margin-top: 0; }
+
+  main { padding: 48px clamp(24px, 5vw, 72px) 64px; max-width: 860px; }
+  main h2 { font-size: 1.7rem; margin: 56px 0 16px; }
+
+  .booker { background: var(--card); border-radius: 20px; padding: 28px; box-shadow: 0 8px 30px rgba(0,0,0,.06); }
+  .booker h2 { margin: 0 0 4px; }
+  .booker .hint { color: var(--muted); margin: 0 0 20px; }
+  fieldset { border: 0; padding: 0; margin: 0 0 20px; }
+  legend { font-weight: 600; margin-bottom: 10px; }
+  .chips { display: flex; gap: 10px; flex-wrap: wrap; }
+  .chips label { position: relative; border: 1.5px solid var(--line); border-radius: 12px; padding: .55em 1em; cursor: pointer; background: #fff; }
+  .chips label small { display: block; color: var(--muted); font-size: .8rem; font-weight: 400; }
+  .chips input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
+  .chips label:has(input:checked) { border-color: var(--accent); background: var(--soft); font-weight: 700; }
+  .chips label:has(input:focus-visible) { outline: 3px solid #f5a524; outline-offset: 2px; }
+  .preview { background: #e9f7ef; border-radius: 12px; padding: 12px 16px; font-size: .95rem; margin: 0 0 16px; }
+  .preview small { display: block; color: var(--muted); font-size: .8rem; }
+
+  .highlight { background: var(--soft); border-radius: 20px; padding: 28px; margin-top: 56px; }
+  .highlight h2 { margin-top: 0; }
+  .highlight ul { margin: 0; padding-left: 1.2em; }
+  .highlight li { margin-bottom: .5em; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .box { background: var(--card); border-radius: 16px; padding: 20px 22px; }
+  .box h3 { margin: 0 0 6px; font-size: 1.1rem; }
+  .box p { margin: 0; }
+  .box .note { color: var(--muted); font-size: .9rem; margin-top: 8px; }
+  .photo { width: 100%; aspect-ratio: 16/7; border-radius: 18px; object-fit: cover; margin-top: 16px; }
+  div.photo { display: grid; place-items: center; text-align: center; font-size: 14px; color: rgba(255,255,255,.95);
+    background: linear-gradient(160deg, color-mix(in srgb, var(--accent) 40%, #fff), var(--accent)); }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; }
+  .gallery img, .gallery div { aspect-ratio: 4/3; border-radius: 14px; object-fit: cover; width: 100%; }
+
+  .steps { list-style: none; padding: 0; margin: 0; counter-reset: s; display: grid; gap: 12px; }
+  .steps li { counter-increment: s; background: var(--card); border-radius: 16px; padding: 18px 22px 18px 72px; position: relative; }
+  .steps li::before { content: counter(s); position: absolute; left: 20px; top: 18px; width: 34px; height: 34px; border-radius: 50%;
+    background: var(--soft); color: var(--accent); font-weight: 700; display: grid; place-items: center; }
+
+  details { background: var(--card); border-radius: 14px; padding: 16px 20px; margin-bottom: 10px; }
+  summary { font-weight: 600; cursor: pointer; }
+  details p { margin: 10px 0 0; }
+
+  .notice { margin-top: 48px; border-left: 4px solid var(--accent); background: var(--card); border-radius: 0 14px 14px 0; padding: 16px 20px; }
+  .notice a { font-weight: 700; }
+
+  footer { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line); font-size: .9rem; color: var(--muted);
+    display: flex; flex-wrap: wrap; gap: 8px 24px; }
+
+  .mobile-bar { display: none; }
+  @media (max-width: 860px) {
+    .layout { grid-template-columns: 1fr; }
+    aside.side { position: static; height: auto; padding: 28px 22px; }
+    aside.side .btn-wa, aside.side .actions { display: none; }
+    .portrait { aspect-ratio: 16/9; }
+    .grid2 { grid-template-columns: 1fr; }
+    main { padding: 32px 20px 120px; }
+    .mobile-bar { display: block; position: fixed; left: 0; right: 0; bottom: 0; padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+      background: color-mix(in srgb, var(--bg) 94%, transparent); backdrop-filter: blur(6px); box-shadow: 0 -4px 20px rgba(0,0,0,.1); z-index: 10; }
+    .mobile-bar .btn-wa { width: 100%; }
+  }
+</style>
+</head>
+<body>
+<div id="draft" role="status">Borrador: los recuadros naranjas son provisionales y deben aprobarse antes de publicar.</div>
+
+<div class="layout">
+  <aside class="side">
+    <!-- Logo: the client's file (<img class="logo" src="images/logo.png" alt="{{NAME}}">) or the chosen
+         proposal from logos.html as inline SVG, wrapped in <div class="ph"> until approved. -->
+    <div class="ph" style="width:max-content"><svg class="logo" viewBox="0 0 300 120" role="img" aria-label="Plomería Pedro">
+      <path d="M58 22c14 20 26 34 26 50a26 26 0 0 1-52 0c0-16 12-30 26-50Z" fill="#9cc4ea"/>
+      <path d="M48 74a10 10 0 0 0 10 10" fill="none" stroke="#1f3a5f" stroke-width="4" stroke-linecap="round"/>
+      <text x="100" y="62" font-family="system-ui, sans-serif" font-weight="800" font-size="30" fill="#f4f8fc">Plomería</text>
+      <text x="101" y="92" font-family="system-ui, sans-serif" font-weight="800" font-size="30" fill="#9cc4ea">Pedro</text>
+    </svg></div>
+    <!-- Photo: <img class="portrait" src="images/{{FILE}}" alt="..."> or the placeholder below. -->
+    <div class="portrait ph" role="img" aria-label="Foto de ejemplo">Foto de ejemplo<br>(tú o tu camioneta)</div>
+    <p class="role">Plomero en Zapopan · 8 años de experiencia</p>
+    <ul class="tags" aria-label="Servicios"><li>Fugas</li><li>Destapes</li><li>Urgencias 24 h</li><li>Llego en 1 hora</li></ul>
+    <!-- Goal WhatsApp: keep the WhatsApp button. Goal call: put
+         <a class="btn-call js-tel" href="#"><svg aria-hidden="true"><use href="#tel-icon"/></svg>Llamar ahora</a>
+         first, and the WhatsApp button second, both inside <div class="actions">. -->
+    <div class="actions">
+      <a class="btn-call js-tel" href="#"><svg aria-hidden="true"><use href="#tel-icon"/></svg>Llamar ahora</a>
+      <a class="btn-wa js-wa" href="#"><svg aria-hidden="true"><use href="#wa-icon"/></svg>WhatsApp</a>
+    </div>
+  </aside>
+
+  <main>
+    <!-- The booker: 2 or 3 fieldsets. Each input's value is the words that go into the message. -->
+    <section class="booker" aria-labelledby="booker-title">
+      <h2 id="booker-title">¿Qué está pasando?</h2>
+      <p class="hint">Elige dos cosas y te escribimos el mensaje. Si puedes, manda una foto de la fuga o del problema.</p>
+      <fieldset data-key="a">
+        <legend>El problema</legend>
+        <div class="chips"><label><input type="radio" name="a" value="una fuga" checked>Fuga</label><label><input type="radio" name="a" value="un destape">Destape</label><label><input type="radio" name="a" value="otro problema de plomería">Otra cosa</label></div>
+      </fieldset>
+      <fieldset data-key="b">
+        <legend>¿Qué tan urgente es?</legend>
+        <div class="chips"><label><input type="radio" name="b" value="es urgente, lo necesito ahora" checked>Urgente<small>ahora mismo</small></label><label><input type="radio" name="b" value="lo necesito hoy">Hoy</label><label><input type="radio" name="b" value="puede ser esta semana">Esta semana</label></div>
+      </fieldset>
+      <p class="preview" aria-live="polite"><small>Tu mensaje:</small><span id="msg"></span></p>
+      <a class="btn-wa" id="send" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa-icon"/></svg>Enviar por WhatsApp</a>
+    </section>
+
+    <!-- OPTIONAL highlight: answers the audience's main worry (e.g. "Un espacio seguro", "Llegamos en 1 hora"). -->
+    <section class="highlight" aria-labelledby="hl-title">
+      <h2 id="hl-title">Urgencias las 24 horas</h2>
+      <ul><li><strong>Llego en 1 hora</strong> a cualquier punto de Zapopan.</li><li><strong>Día y noche</strong>, también domingos y festivos.</li><li><strong>Precio por teléfono</strong>, sin compromiso, antes de ir.</li><li><strong>8 años</strong> resolviendo fugas y destapes.</li></ul>
+    </section>
+
+    <section aria-labelledby="offer-title">
+      <h2 id="offer-title">Lo que hago</h2>
+      <div class="grid2"><div class="box"><h3>Fugas</h3><p>Localizo y reparo fugas de agua en tuberías, llaves, tinacos y baños, antes de que dañen más.</p></div><div class="box"><h3>Destapes</h3><p>Coladeras, lavabos, fregaderos, regaderas y drenaje tapados.</p></div></div>
+      <!-- OPTIONAL photo or gallery (shops, services' before/after). -->
+    </section>
+
+    <section aria-labelledby="steps-title">
+      <h2 id="steps-title">Cómo empezar</h2>
+      <ol class="steps"><li><strong>Llámame o manda WhatsApp.</strong> Si puedes, con una foto del problema.</li><li><strong>Te doy precio por teléfono.</strong> Sin compromiso.</li><li><strong>Llego en 1 hora</strong> y lo resuelvo.</li></ol>
+    </section>
+
+    <!-- OPTIONAL trust: credentials, numbers, reviews (never patient reviews in mental health). -->
+    <section aria-labelledby="trust-title">
+      <h2 id="trust-title">Trabajos recientes</h2>
+      <div class="gallery"><div class="photo ph" role="img" aria-label="Foto de ejemplo">Foto de ejemplo<br>(antes y después)</div><div class="photo ph" role="img" aria-label="Foto de ejemplo">Foto de ejemplo<br>(un trabajo terminado)</div><div class="photo ph" role="img" aria-label="Foto de ejemplo">Foto de ejemplo<br>(tu camioneta o herramienta)</div></div><p class="ph">«[Comentario de un cliente]» – [Nombre]</p>
+    </section>
+
+    <section aria-labelledby="faq-title">
+      <h2 id="faq-title">Preguntas frecuentes</h2>
+      <details><summary>¿Cuánto cuesta?</summary><p>Te doy precio por teléfono, sin compromiso, antes de ir.</p></details><details><summary>¿Atiendes en la noche o en domingo?</summary><p>Sí. Las urgencias las atiendo las 24 horas, todos los días.</p></details><details><summary>¿En qué zonas trabajas?</summary><p>En todo Zapopan. Si estás cerca, pregúntame.</p></details><details><summary>¿Qué hago mientras llegas?</summary><p>Si es una fuga, cierra la llave de paso del agua. Si no sabes dónde está, llámame y te digo cómo encontrarla.</p></details>
+    </section>
+
+
+    <footer>
+      <span>Lun a sáb 8:00 a 19:00 · Urgencias 24 h</span>
+      <span>Tel. y WhatsApp <a class="js-tel ph" href="#"><span class="js-phone"></span></a></span>
+      <span>Zapopan, Jalisco</span>
+      <a href="aviso-de-privacidad.html">Aviso de privacidad</a>
+    </footer>
+  </main>
+</div>
+
+<!-- Goal call: the bar holds the call button (and a short WhatsApp one) side by side. -->
+
+<div class="mobile-bar"><div style="display:grid;grid-template-columns:2fr 1fr;gap:10px"><a class="btn-call js-tel" href="#"><svg aria-hidden="true"><use href="#tel-icon"/></svg>Llamar ahora</a><a class="btn-wa js-wa" href="#" aria-label="WhatsApp"><svg aria-hidden="true"><use href="#wa-icon"/></svg></a></div></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="tel-icon" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1Z"/></symbol><symbol id="wa-icon" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3Z"/></symbol></svg>
+
+<script>
+  // ---- Fill these ----
+  const COUNTRY_CODE = "52";   // e.g. "52" for Mexico, digits only
+  const PHONE = "3312345678";          // national number, digits only
+  const DEFAULT_MSG = "Hola Pedro, vi tu página y necesito un plomero."; // e.g. "Hola, vi tu página y me gustaría agendar una cita."
+  // Message built from the booker; {a}, {b}, {c} are the chosen values of each fieldset.
+  const TEMPLATE = "Hola Pedro, vi tu página. Tengo {a} en Zapopan y {b}. Te mando una foto.";     // e.g. "Hola, vi tu página. Me gustaría una primera sesión sobre {a}, de preferencia {b}."
+  // ---------------------
+
+  const WA = "https://wa.me/" + COUNTRY_CODE + PHONE;
+  const wa = text => WA + "?text=" + encodeURIComponent(text);
+  document.querySelectorAll(".js-wa").forEach(a => { a.href = wa(DEFAULT_MSG); a.target = "_blank"; a.rel = "noopener"; });
+  document.querySelectorAll(".js-tel").forEach(a => a.href = "tel:+" + COUNTRY_CODE + PHONE);
+  document.querySelectorAll(".js-phone").forEach(s => s.textContent = PHONE.replace(/(\d{2})(\d{4})(\d{4})$/, "$1 $2 $3"));
+
+  function update() {
+    let text = TEMPLATE;
+    document.querySelectorAll(".booker fieldset").forEach(f => {
+      const c = f.querySelector("input:checked");
+      text = text.replace("{" + f.dataset.key + "}", c ? c.value : "");
+    });
+    document.getElementById("msg").textContent = text;
+    document.getElementById("send").href = wa(text);
+  }
+  document.querySelectorAll(".booker input").forEach(i => i.addEventListener("change", update));
+  update();
+
+  if (document.querySelector(".ph")) document.getElementById("draft").classList.add("on");
+</script>
+</body>
+</html>

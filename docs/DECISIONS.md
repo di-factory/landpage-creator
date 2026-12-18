@@ -43,3 +43,6 @@ Settled in grilling rounds with the owner. Newest last.
 | 37 | The repo is a plugin marketplace (`di-factory`) holding one plugin, `landing-builder`; claude.ai gets the same skill folder as `dist/landing-builder.zip`. | One source for every tool. |
 | 38 | The skill works in two modes: direct (the business owner talks to the assistant) and relay (an operator forwards the messages). | Clients with their own Claude can build their page; the team can still run it for others. |
 | 39 | The framework and questions moved from `docs/` into the skill's `references/`. | The skill must carry them wherever it is installed. |
+| 40 | From client-03, the first run of the packaged skill: a "call me" goal puts a call button first and WhatsApp second; the template supports both. | The template only knew WhatsApp. |
+| 41 | Examples in questions never contain realistic phone numbers or addresses; an answer that matches an example is flagged for confirmation. | The plumber's "number" was the one from our example. |
+| 42 | Emergency services lead with response time and hours, and get a "what do I do meanwhile" FAQ. | It is what someone with a leak is looking for. |

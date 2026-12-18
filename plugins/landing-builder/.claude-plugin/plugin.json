@@ -1,6 +1,6 @@
 {
   "name": "landing-builder",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Builds a one-page website (landing page) for a small business or professional through a short guided interview in Spanish or English, with a WhatsApp booker, logo proposals and a privacy notice draft.",
   "author": { "name": "Di-Factory" },
   "repository": "https://github.com/di-factory/landpage-creator",
