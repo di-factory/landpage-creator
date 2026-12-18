@@ -5,4 +5,4 @@ mensajes cortos. Si prefieres inglés, dímelo cuando quieras.
 **2.** Cuando alguien visite tu página, ¿qué quieres que haga? Por ejemplo: escribirte por
 WhatsApp, llamarte, agendar una cita o comprar.
 
-<!-- As sent in the simulation. The current wording is in docs/QUESTIONS.es.md. -->
+<!-- As sent in the simulation. The current wording is in plugins/landing-builder/skills/landing-builder/references/questions.es.md. -->

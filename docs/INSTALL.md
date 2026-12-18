@@ -1,100 +1,96 @@
-# Installing and using landpage-creator
+# Installing the landing-builder skill
 
-For anyone at Di-Factory who builds a client's landing page with this repo. Until the agent
-exists, the flow runs in Claude Code: Claude interviews the client (through you), builds the
-page and publishes a preview.
+`landing-builder` is a **skill**: a folder of instructions, questions and page templates
+that any skills-capable AI assistant loads. Once installed, the assistant interviews the
+business owner (or you, relaying for a client), builds a one-page website with a WhatsApp
+booker, and takes it through review. It is not a separate program or server.
 
-## 1. What you need
+Pick the section for the tool you use. After installing, start with:
+**"Quiero crear la página web de mi negocio"** (or "Build a landing page for a client").
 
-- **Claude Code**, in the terminal, the desktop app, or the web at claude.ai/code. Any of
-  these works.
-- **Access to the GitHub repo** `di-factory/landpage-creator` (ask the owner to add you).
-- **Git**, if you work on your own computer.
-- **A Vercel account**, only if you publish previews yourself (Vercel is the default host;
-  a project can choose another).
-- **A browser** to look at the pages. No Node, Python or build tools: a page is one HTML
-  file.
+## claude.ai (web, desktop or phone app)
 
-## 2. Install Claude Code
+For anyone with a Claude account, including clients building their own page.
 
-On macOS or Linux:
+1. Get `landing-builder.zip` (from this repo's `dist/` folder, or from Di-Factory).
+2. Turn on code execution: **Settings > Capabilities > "Code execution and file creation"**.
+   On Team or Enterprise plans an owner enables it, and skills, under Organization settings.
+3. Open **claude.ai/customize/skills/yours**, click **Add**, then **Upload skill**, and drop
+   in the zip.
+4. Start a new chat and say what you want. Attach photos and your logo straight into the
+   chat when Claude asks for them. The page comes back as files you can download.
 
-```bash
-curl -fsSL https://claude.ai/install.sh | bash
+Available on Free, Pro, Max, Team and Enterprise plans (per Claude's docs, December 2026).
+
+## Claude Code (terminal, desktop app, or claude.ai/code)
+
+For Di-Factory's team and technical users. While the repo is private, you need read access
+to `di-factory/landpage-creator` and git credentials on your machine (an SSH key, or run
+`gh auth login` then `gh auth setup-git`).
+
+In a Claude Code session:
+
+```
+/plugin marketplace add di-factory/landpage-creator
 ```
 
-Or with npm (Node 18 or newer):
-
-```bash
-npm install -g @anthropic-ai/claude-code
+```
+/plugin install landing-builder@di-factory
 ```
 
-Then run `claude` once and sign in. Current instructions for Windows and other options are
-at https://code.claude.com/docs.
-
-**On the web instead:** open claude.ai/code, connect GitHub when asked, and start a session
-with the `di-factory/landpage-creator` repo selected. Skip step 3.
-
-## 3. Get the repo
+Or from your shell:
 
 ```bash
-git clone https://github.com/di-factory/landpage-creator.git
+claude plugin marketplace add di-factory/landpage-creator
 ```
 
 ```bash
-cd landpage-creator && claude
+claude plugin install landing-builder@di-factory
 ```
 
-Claude reads `CLAUDE.md` and loads the skills in `.claude/skills/` (`grilling`,
-`prototype`, `to-questionnaire`, `to-spec`) by itself; nothing else to install. To check,
-ask Claude: "¿Qué skills tienes de este repo?"
+Claude uses the skill when you ask for a landing page; you can also call it as
+`/landing-builder:landing-builder`. Check it is there with `claude plugin list`.
 
-To update later:
+Pages are written to `clients/<slug>/` in the folder where you run Claude Code.
+
+## Codex (OpenAI)
+
+Codex reads the same plugin marketplace format. Untested by us; the same layout installs
+this way for other published skill repos:
 
 ```bash
-git pull
+codex plugin marketplace add di-factory/landpage-creator
 ```
 
-## 4. Build a page for a new client
+```bash
+codex plugin add landing-builder@di-factory
+```
 
-Paste this to Claude to start (change the number):
+Without plugin support, copy the folder `plugins/landing-builder/skills/landing-builder/`
+into the skills folder your Codex version reads (see Codex's documentation on skills).
 
-> New client: client-03. Run the interview in `docs/FRAMEWORK.md` with the questions in
-> `docs/QUESTIONS.es.md`. Write each message for me to forward to the client; I'll paste
-> back the answers. Then build the page in `clients/client-03/` the way client-01 and
-> client-02 were built, and record the answers and what we learned in `answers.md`.
+## Other tools
 
-What happens next:
+Any assistant that supports Agent Skills (a folder with a `SKILL.md`) can use the same
+folder: `plugins/landing-builder/skills/landing-builder/`.
 
-1. **Interview.** Claude writes the welcome note (message 0, signed with your name) and
-   message 1. You send it to the client (WhatsApp or email)
-   and paste back the reply. About 4 to 6 messages, about 9 questions. The client can
-   answer "paso" on up to 3 optional blocks, and "sí a todo" to accept the recommendations.
-2. **Build.** Claude builds `clients/client-NN/index.html` and, when needed, `logos.html`
-   (logo proposals) and `aviso-de-privacidad.html` (a basic draft, not legal advice).
-   Anything the client did not give is a dashed box marked **"Por aprobar"**, and the page
-   shows an orange draft banner while any remain.
-3. **Review.** The client sees a preview and answers "aprobado" or lists changes. Two rounds
-   of changes are included; more is a new request.
-4. **Publish.** Only when no "Por aprobar" box is left and the client approved. Ask Claude to
-   publish to Vercel (or the hosting the project chose).
+## Updating
 
-## 5. Rules to keep
+- Claude Code and Codex: plugins update from the repo (`/plugin` shows updates).
+- claude.ai: upload the new `landing-builder.zip` to replace the old one.
 
-- **Clients are anonymous in the repo**: `client-01`, `client-02`... Their business name
-  only appears in their own page.
-- **Nothing goes to production** until the client approves the finished page.
-- **Page text** is in the client's language (Spanish by default); code and docs in English.
-- **New decisions** go to `docs/DECISIONS.md`; lessons from each client go to their
-  `answers.md` and, when they change the interview, to `docs/QUESTIONS.es.md`.
-- **Work on a branch** and open a pull request; the owner merges.
-
-## 6. Where things are
+## For maintainers
 
 | Path | What |
 |---|---|
-| `docs/FRAMEWORK.md` | Blocks, business types, message flow, rules |
-| `docs/QUESTIONS.es.md` | The questions in Spanish, per business type |
+| `plugins/landing-builder/skills/landing-builder/SKILL.md` | The skill's instructions |
+| `.../references/framework.md` | Blocks, business types, message flow, rules |
+| `.../references/questions.es.md` | The questions in Spanish, per business type |
+| `.../templates/` | Page and privacy notice templates |
+| `.claude-plugin/marketplace.json`, `plugins/landing-builder/.claude-plugin/plugin.json` | Plugin packaging |
+| `scripts/build-skill-zip.sh` | Rebuilds `dist/landing-builder.zip` for claude.ai |
 | `docs/DECISIONS.md` | Every decision and why |
-| `clients/client-NN/` | One folder per client: answers, page, logos, privacy draft |
-| `.claude/skills/` | The skills Claude uses (from mattpocock/skills, MIT) |
+| `clients/client-NN/` | Worked examples from the simulations |
+
+After changing the skill: run `claude plugin validate . --strict`, rebuild the zip, bump
+`version` in `plugin.json`, and record lessons in `docs/DECISIONS.md`.

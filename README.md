@@ -10,4 +10,14 @@ Two phases:
 2. **As an agent**: package that framework as an independent agent that runs the interview
    with the client and produces and publishes the page.
 
-Install and use it: `docs/INSTALL.md`. Decisions so far: `docs/DECISIONS.md`.
+It ships as a **skill**, `landing-builder`, for claude.ai, Claude Code and Codex. Install it
+(full steps in `docs/INSTALL.md`):
+
+```
+/plugin marketplace add di-factory/landpage-creator
+/plugin install landing-builder@di-factory
+```
+
+On claude.ai, upload `dist/landing-builder.zip` under Customize > Skills.
+
+Decisions so far: `docs/DECISIONS.md`.

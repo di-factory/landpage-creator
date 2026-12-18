@@ -1,6 +1,6 @@
 # Interview framework
 
-The interview the agent runs with each client. Grilling style: short rounds, each question
+The interview run with each client. Grilling style: short rounds, each question
 with an example or a recommended default, so the client can reply "sí".
 
 ## Blocks
@@ -37,7 +37,7 @@ Decided from the first answer, confirmed in the second message.
 | 4 | Contact and legal; language and domain | 7, 8 |
 | 5 | Only if needed: what is still missing from answered questions | any |
 
-The wording for each type, in Spanish, is in `docs/QUESTIONS.es.md`.
+The wording for each type, in Spanish, is in `questions.es.md` (next to this file).
 
 ## Rules
 

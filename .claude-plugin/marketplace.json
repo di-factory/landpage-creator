@@ -1,0 +1,12 @@
+{
+  "name": "di-factory",
+  "owner": { "name": "Di-Factory" },
+  "description": "Di-Factory's plugins.",
+  "plugins": [
+    {
+      "name": "landing-builder",
+      "source": "./plugins/landing-builder",
+      "description": "Builds a one-page website for a small business through a short guided interview."
+    }
+  ]
+}
