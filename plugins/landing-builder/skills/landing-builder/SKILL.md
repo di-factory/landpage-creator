@@ -31,6 +31,9 @@ Read `references/framework.md` (blocks, business types, rules) and
   "sí a todo".
 - **Never invent facts**: names, licence numbers, prices, reviews, addresses. What is
   missing becomes a placeholder.
+- Examples you improvise never contain realistic phone numbers, emails or addresses
+  (write "33 XXXX XXXX"): clients copy them. If an answer matches one of your examples,
+  mark it "Por aprobar" and ask the client to confirm it.
 - Keep a running summary of answers. In Claude Code, write it to
   `clients/<slug>/answers.md` (see "Files").
 
@@ -55,24 +58,31 @@ writes the WhatsApp message):
 1. Replace every `{{TOKEN}}`. Delete OPTIONAL sections the answers do not support; do not
    pad the page with generic sections.
 2. Pick the palette the client chose (azul, verde, cálido) or the one closest to their brand.
-3. Booker: 2-3 fieldsets drawn from the answers (reason or service, place or modality,
+3. Main action: for a WhatsApp or booking goal, the WhatsApp button. For "que me llamen",
+   the call button (`btn-call`, `js-tel`) first and WhatsApp second, in the side panel and the
+   phone bar (see the comments in the template). Ask in the interview whether they also
+   want WhatsApp, and recommend it.
+4. Booker: 2-3 fieldsets drawn from the answers (reason or service, place or modality,
    time of day using their real hours). The message template must read naturally with
    every combination.
-4. Write copy for **this audience's worries** (from block 3), plainly, in the client's
+5. Write copy for **this audience's worries** (from block 3), plainly, in the client's
    language. Short sentences, no clichés, no promises of results.
-5. Everything not supplied stays visible with `class="ph"` ("Por aprobar"). The page shows
+6. Everything not supplied stays visible with `class="ph"` ("Por aprobar"). The page shows
    a draft banner while any remain; that is intended.
-6. Photos the client sent go in `images/` next to the page (resize to at most 1600 px wide)
+7. Photos the client sent go in `images/` next to the page (resize to at most 1600 px wide)
    and replace the placeholders. If you can deliver only one file, embed them as
    compressed data URIs instead.
-7. Type-specific rules:
+8. Type-specific rules:
    - Mental health: no patient testimonials. If they do not attend suicide risk, include the
      national crisis line in a notice, after the client agrees (Mexico: Línea de la Vida
      800 911 2000; look up and confirm the current number for other countries).
    - Fixed premises: publish the neighbourhood only, unless the client wants the full
      address.
-   - Price worries with no published price: "Pregúntame por costos y opciones por WhatsApp".
-8. Check it: open it in a browser if you can (desktop and phone width), click each chip and
+   - Price worries with no published price: "Pregúntame por costos y opciones por WhatsApp"
+     (for calls: "Te doy precio por teléfono, sin compromiso").
+   - Emergency services: lead with the response time and hours ("Llego en 1 hora",
+     "Urgencias 24 h"), and add a "what do I do meanwhile" FAQ (e.g. close the water valve).
+9. Check it: open it in a browser if you can (desktop and phone width), click each chip and
    confirm the message and the `https://wa.me/<country><number>?text=` link are right.
 
 ## 5. Review and publish

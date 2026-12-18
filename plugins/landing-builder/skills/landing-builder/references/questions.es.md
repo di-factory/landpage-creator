@@ -90,6 +90,8 @@ Puedes contestar "paso" en estas preguntas; lo que falte lo cubriremos con un ej
 
 - **Contacto:** Tu WhatsApp o teléfono, dirección (si atiendes en un lugar fijo), **días y horas**
   de atención y redes sociales. _Salud y profesionales:_ ¿tienes aviso de privacidad?
+  _Ejemplo: "WhatsApp 33 XXXX XXXX · Lun a sáb 8 a 19 h · Facebook: Tu Negocio"._
+  _Si el objetivo es que te llamen: ¿el número para llamadas y WhatsApp es el mismo?_
 - **Idioma y dirección web:** ¿Quieres la página en español, en inglés o en ambos? ¿Ya tienes
   un dominio (por ejemplo, _tunegocio.com_)? _Te recomendamos: solo en español y, si no
   tienes dominio, empezar con una dirección gratuita y comprarlo después. Si estás de
